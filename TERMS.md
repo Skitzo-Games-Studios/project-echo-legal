@@ -2,7 +2,7 @@
 
 Last updated: 28 December 2026
 
-These terms are between you and Skitzo Game Studios, in the United Kingdom, which makes Project Echo: The Fractured Reality. By joining the closed alpha you agree to them. Contact: skitzo.games.studios.official@gmail.com.
+These terms are between you and Skitzo Games Studios, in the United Kingdom, which makes Project Echo: The Fractured Reality. By joining the closed alpha you agree to them. Contact: skitzo.games.studios.official@gmail.com.
 
 ## Joining
 

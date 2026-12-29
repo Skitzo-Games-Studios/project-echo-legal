@@ -4,7 +4,7 @@ Last updated: 28 December 2026
 
 ## Who we are
 
-Skitzo Game Studios, in the United Kingdom, makes Project Echo: The Fractured Reality and runs its closed alpha. We decide how the information below is used. Contact: skitzo.games.studios.official@gmail.com.
+Skitzo Games Studios, in the United Kingdom, makes Project Echo: The Fractured Reality and runs its closed alpha. We decide how the information below is used. Contact: skitzo.games.studios.official@gmail.com.
 
 ## Your sign-in
 
